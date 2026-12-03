@@ -13,7 +13,5 @@ npm run build    # production build in dist/
 npm run preview  # serve the production build
 ```
 
-### Writing a post
-Add an entry to `src/resources/posts.json` (`slug`, `title`, `date` as `YYYY-MM-DD`, `author`, `tags`, `body`).
-Each `body` item is a paragraph string (supports `[text](url)` links) or a code block `{ "code": "...", "lang": "js" }`.
-Optionally set `cover` to an image path in `public/`. The RSS feed is regenerated on every build.
+### Blog (archived)
+The blog is off the site for now. The posts and the code that rendered them are kept in `archive/blog/`, which is not part of the build; see the README there to bring it back.

@@ -5,7 +5,6 @@ const NAV = [
   ['#projects', 'Projects'],
   ['#/resources', 'Resources'],
   ['#services', 'Consulting'],
-  ['#blog', 'Blog'],
   ['#contact', 'Contact']
 ]
 

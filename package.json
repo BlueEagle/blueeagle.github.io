@@ -7,11 +7,8 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "rss": "node scripts/build-rss.cjs",
-    "predev": "npm run rss",
     "dev": "vite",
     "start": "npm run dev",
-    "prebuild": "npm run rss",
     "build": "vite build",
     "preview": "vite preview"
   },

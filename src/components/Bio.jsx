@@ -7,7 +7,7 @@ const Bio = () => (
       <p className="about-hello">Hello, I'm Collin.</p>
       <h1 className="about-title">Senior Security Engineer @ MX Technologies: AppSec, DLP, IDP, Full Stack, Native, and AI.</h1>
       <div className="about-actions">
-        <a href="#blog" className="btn btn-primary">Read the blog</a>
+        <a href="#projects" className="btn btn-primary">See my projects</a>
         <a href="#contact" className="btn btn-secondary">Get in touch</a>
       </div>
     </div>
