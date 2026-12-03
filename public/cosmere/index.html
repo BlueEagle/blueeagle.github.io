@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmere Reading Chart · Collin's Code</title>
+<meta name="description" content="Track your way through every book in Brandon Sanderson's Cosmere, in reading order, and share your progress.">
+<meta name="theme-color" content="#F5EFE6">
+<link rel="canonical" href="https://ballou.rocks/cosmere/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cosmere Reading Chart">
+<meta property="og:description" content="Every Cosmere book in reading order. Check them off and share your progress.">
+<meta property="og:url" content="https://ballou.rocks/cosmere/">
+<meta property="og:image" content="https://ballou.rocks/cosmere/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/cosmere/style.css">
+</head>
+<body>
+<main class="wrap">
+
+<header class="top">
+  <div class="topbar">
+    <a class="home" href="/#/resources"><img src="/icon.svg" alt="">Collin's Code</a>
+    <button type="button" class="ghost" id="theme">Dark</button>
+  </div>
+  <p class="eyebrow">Brandon Sanderson's Cosmere</p>
+  <h1>Cosmere Reading Chart</h1>
+  <p class="lede">Every Cosmere book, novella, short story and picture book in one list. Tap a book to mark it as reading or read. Your progress stays in this browser; nothing is uploaded.</p>
+</header>
+
+<div class="banner" id="shared-banner" hidden>
+  <p><strong id="shared-who">Someone</strong>'s chart, from a shared link. This is a view only; it hasn't changed your own chart.</p>
+  <div class="banner-actions">
+    <a class="btn" href="/cosmere/" id="mine">Open my chart</a>
+    <button type="button" class="btn ghost" id="adopt">Use this as my chart</button>
+  </div>
+</div>
+
+<section class="summary" aria-label="Progress">
+  <div class="big">
+    <span class="pct" id="pct">0%</span>
+    <span class="count" id="count">0 of 0 read</span>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="bar-read"></i><i id="bar-reading"></i></div>
+  <p class="next" id="next"></p>
+  <div class="groups" id="groups"></div>
+</section>
+
+<section class="share" id="share" aria-labelledby="share-h">
+  <div class="share-head">
+    <h2 id="share-h">Share your progress</h2>
+    <label class="name">Name on the card
+      <input id="name" type="text" maxlength="40" placeholder="Your name (optional)" autocomplete="nickname">
+    </label>
+  </div>
+  <canvas id="card" width="1200" height="630" aria-label="Image of your reading progress"></canvas>
+  <div class="share-actions">
+    <button type="button" class="btn" id="share-native" hidden>Share…</button>
+    <button type="button" class="btn" id="download">Download image</button>
+    <button type="button" class="btn ghost" id="copy-link">Copy link to my chart</button>
+  </div>
+  <div class="socials" aria-label="Post to">
+    <a id="s-x" target="_blank" rel="noopener">X</a>
+    <a id="s-bsky" target="_blank" rel="noopener">Bluesky</a>
+    <a id="s-threads" target="_blank" rel="noopener">Threads</a>
+    <a id="s-fb" target="_blank" rel="noopener">Facebook</a>
+    <a id="s-reddit" target="_blank" rel="noopener">Reddit</a>
+  </div>
+  <p class="fine" id="share-status" aria-live="polite">The link shows your chart to whoever opens it. Social sites can't attach the image for you; download it (or use Share… on a phone) and add it to your post.</p>
+</section>
+
+<section class="list-wrap" aria-labelledby="list-h">
+  <div class="list-head">
+    <h2 id="list-h">Reading order</h2>
+    <div class="chips" role="group" aria-label="Show">
+      <button type="button" class="chip active" data-filter="all">Everything</button>
+      <button type="button" class="chip" data-filter="novels">Novels only</button>
+      <button type="button" class="chip" data-filter="left">Not read yet</button>
+    </div>
+  </div>
+  <ol class="books" id="books"></ol>
+</section>
+
+<section class="about-order">
+  <h2>About this order</h2>
+  <p>Brandon hasn't published one numbered list of every Cosmere book. On his site he says you can start with any series (good first books are The Final Empire, The Emperor's Soul, The Way of Kings, Elantris and Warbreaker) and should read each series in order. He has also said where a few novellas belong.</p>
+  <p>So this chart follows publication order, with those novellas moved to the places he gave: Secret History after The Bands of Mourning, Edgedancer before Oathbringer, and Dawnshard before Rhythm of War. Books marked <span class="tag placed">Brandon's placement</span> are in a spot he named. Books marked <span class="tag start">Good start</span> are on his list of starting points.</p>
+  <p>Short stories marked "Arcanum Unbounded" are collected in <em>Arcanum Unbounded: The Cosmere Collection</em>. Updated December 2026.</p>
+  <div class="tools">
+    <button type="button" class="linkish" id="export">Back up my chart</button>
+    <label class="linkish">Restore a backup<input type="file" id="import" accept="application/json,.json" hidden></label>
+    <button type="button" class="linkish danger" id="reset">Clear my chart</button>
+  </div>
+  <p class="fine">Not affiliated with Brandon Sanderson or Dragonsteel. Cosmere is a trademark of Dragonsteel.</p>
+</section>
+
+</main>
+<script src="/cosmere/books.js"></script>
+<script src="/cosmere/app.js"></script>
+</body>
+</html>
