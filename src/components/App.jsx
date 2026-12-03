@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import NavBar from './NavBar'
 import Bio from './Bio'
+import NexusWelcome from './NexusWelcome'
 import Projects, { useRecentRepos } from './Projects'
 import ServicesPage from './ServicesPage'
 import ContactPage from './ContactPage'
@@ -70,6 +71,7 @@ function App() {
         <ResourcesPage />
       ) : (
         <main>
+          <NexusWelcome />
           <Bio />
           <Projects repos={repos} error={reposError} />
           <ServicesPage />

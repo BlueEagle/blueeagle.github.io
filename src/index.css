@@ -97,6 +97,26 @@ a:hover { color: var(--ink); }
 .service-body { color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
 .cta-link { align-self: flex-start; font-size: 15px; font-weight: 500; }
 
+/* Temporary Dragonsteel Nexus welcome (NexusWelcome.jsx) */
+.nexus { background: var(--soft); border-bottom: 1px solid var(--line); }
+.nexus-inner { max-width: 1120px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-direction: column; gap: 24px; }
+.nexus-eyebrow { font-family: var(--mono); font-size: 14px; color: var(--accent); }
+.nexus-title { font-size: clamp(30px, 5vw, 48px); line-height: 1.1; font-weight: 600; letter-spacing: -0.03em; text-wrap: balance; }
+.nexus-tool { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: center; }
+.nexus-tool:hover { color: var(--ink); border-color: var(--accent); }
+.nexus-tool-img { width: 100%; height: auto; display: block; }
+.nexus-tool-copy { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 10px; }
+.nexus-tool-kicker { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+.nexus-tool-name { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+.nexus-tool-desc { color: var(--muted); font-size: 16px; line-height: 1.55; }
+.nexus-tool-cta { align-self: flex-start; margin-top: 6px; background: var(--ink); color: var(--bg); padding: 12px 20px; border-radius: 999px; font-size: 15px; font-weight: 500; }
+.nexus-tool:hover .nexus-tool-cta { background: var(--accent); }
+.nexus-socials { display: flex; flex-direction: column; gap: 12px; }
+.nexus-label { font-size: 15px; font-weight: 600; }
+.nexus-social-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+.nexus-social { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+.nexus-social:hover { border-color: var(--accent); color: var(--ink); }
+
 /* Back link (Resources page) */
 .back-link { font-size: 14px; font-family: var(--mono); }
 
