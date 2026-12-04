@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react'
 import NavBar from './NavBar'
 import Bio from './Bio'
 import NexusWelcome from './NexusWelcome'
-import Projects, { useRecentRepos } from './Projects'
 import ServicesPage from './ServicesPage'
 import ContactPage from './ContactPage'
 import ResourcesPage from './ResourcesPage'
@@ -23,7 +22,6 @@ function App() {
   const [theme, setTheme] = useState(() => document.documentElement.getAttribute('data-theme') || 'light')
   const [route, setRoute] = useState(pageRoute)
   const pendingScroll = useRef(null)
-  const { repos, error: reposError } = useRecentRepos()
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
@@ -73,7 +71,6 @@ function App() {
         <main>
           <NexusWelcome />
           <Bio />
-          <Projects repos={repos} error={reposError} />
           <ServicesPage />
           <ContactPage />
         </main>

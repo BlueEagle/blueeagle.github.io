@@ -2,7 +2,6 @@ import React from 'react'
 
 const NAV = [
   ['#about', 'About'],
-  ['#projects', 'Projects'],
   ['#/resources', 'Resources'],
   ['#services', 'Consulting'],
   ['#contact', 'Contact']
